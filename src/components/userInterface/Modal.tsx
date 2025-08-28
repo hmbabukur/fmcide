@@ -1,6 +1,12 @@
-import React from 'react';
+import React, { ReactNode } from 'react';
 
-function Modal({ isOpen, onClose, children }) {
+interface ModalProps {
+    isOpen: boolean;
+    onClose: () => void;
+    children: ReactNode;
+}
+
+function Modal({ isOpen, onClose, children }: ModalProps) {
     if (!isOpen) return null;
 
     return (
@@ -8,7 +14,7 @@ function Modal({ isOpen, onClose, children }) {
             <div onClick={(e) => e.stopPropagation()} className="bg-white rounded-lg relative w-11/12 md:w-1/3">
                 <button
                     onClick={onClose}
-                    className="absolute top-5 right-8 text-gray-400 hover:text-gray-600 text-3xl hover:text-red-500"
+                    className="absolute top-5 right-8 font-semibold text-gray-600 text-3xl hover:text-red-500"
                 >
                     &times;
                 </button>

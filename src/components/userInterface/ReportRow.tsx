@@ -1,6 +1,10 @@
 import React from 'react';
 
-function ReportRow({ label, value }) {
+interface ReportRowProps{
+    label: string;
+    value: string;
+}
+function ReportRow({ label, value }: ReportRowProps) {
     return (
         <div className="grid grid-cols-2 mb-4 text-sm text-gray-700">
             <div>

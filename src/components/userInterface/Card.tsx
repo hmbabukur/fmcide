@@ -1,8 +1,18 @@
 import React from "react";
-import InputField from "../userInterface/InputField";
+import InputField from "./InputField";
 import Button from "./Button";
 
-function Card({ image, title, description, placeholder, buttonText, label, isLast, onClick }) {
+interface CardProps {
+  image: string;
+  title: string;
+  description: string;
+  placeholder?: string;
+  buttonText?: string;
+  label?: string;
+  isLast?: boolean;
+  onClick?: React.MouseEventHandler<HTMLButtonElement> | undefined;
+}
+function Card({ image, title, description, placeholder, buttonText, label, isLast, onClick }: CardProps) {
   return (
     <div  className="bg-white rounded-xl shadow-md p-2 flex flex-col items-center w-full hover:cursor-pointer sm:w-[300px]">
       <img src={image} alt={title} className="w-full h-40 object-cover rounded-t-xl mb-3" />

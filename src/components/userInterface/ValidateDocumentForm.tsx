@@ -5,7 +5,10 @@ import ReportRow from './ReportRow';
 import FormFooter from './FormFooter';
 import {modalDocumentData} from '../../data/listItemsData'
 
-function ValidateDocumentForm({ onClose }) {
+interface ValidateDocumentFormProps{
+    onClose: () => void;
+}
+function ValidateDocumentForm({ onClose }: ValidateDocumentFormProps) {
 
     return (
         <div className="w-full flex flex-col">

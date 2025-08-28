@@ -3,7 +3,10 @@ import ServiceGrid from "./ServiceGrid";
 import CourtOfTheArm from '../../assets/CourtOfTheArm.jpg';
 import { FaInstagram, FaTwitter, FaFacebook, FaYoutube } from 'react-icons/fa';
 
-function HeroSection({onEngageUsClick}) {
+interface HeroSectionProp{
+    onEngageUsClick: () => void;
+}
+function HeroSection({onEngageUsClick}: HeroSectionProp) {
     return (
         <main className="w-full px-6 py-12">
             <h2 className="text-2xl md:text-4xl font-bold text-gray-800 text-center mb-10 tracking-wide">
@@ -13,7 +16,7 @@ function HeroSection({onEngageUsClick}) {
                 Quick Links
             </div>
 
-            <ServiceGrid onEngageUsClick={onEngageUsClick}/>
+            <ServiceGrid onClick={onEngageUsClick}/>
 
             <section className="w-full">
                 <div className="flex flex-col mt-16 pl-12 md:pl-32 mx-auto">

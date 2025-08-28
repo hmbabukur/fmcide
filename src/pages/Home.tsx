@@ -3,7 +3,10 @@ import HeroSection from '../components/sections/HeroSection'
 import Navbar from '../components/global/Navbar'
 import Footer from '../components/global/Footer'
 
-function Home({ onEngageUsClick }) {
+interface HomeProps {
+  onEngageUsClick: () => void;
+}
+function Home({ onEngageUsClick }: HomeProps) {
   return (
     <div>
       <Navbar />

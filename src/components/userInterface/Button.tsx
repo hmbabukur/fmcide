@@ -1,7 +1,15 @@
 import React from "react";
 import { FaArrowRight } from 'react-icons/fa';
 
-function Button({ text, onClick, variant = "primary", isLast }) {
+interface ButtonProps {
+    text: string;
+    onClick?: React.MouseEventHandler<HTMLButtonElement> | undefined;
+    variant?: "primary" | "secondary";
+    isLast?: boolean | undefined;
+    className?: string;
+}
+
+function Button({ text, onClick, variant = "primary", isLast, className }: ButtonProps) {
   const baseStyle = "px-6 py-3 rounded-3xl font-medium transition flex items-center gap-2 justify-center";
   const variants = {
     primary: `${baseStyle} bg-green-800 hover:bg-green-700 text-white`,

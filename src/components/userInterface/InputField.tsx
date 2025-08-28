@@ -1,6 +1,11 @@
 import React from "react";
 
-function InputField({ placeholder, className = "" }) {
+interface InputFieldProps{
+  placeholder: string;
+  className: string;
+}
+
+function InputField({ placeholder, className = "" }:InputFieldProps) {
   return (
     <input
       type="text"

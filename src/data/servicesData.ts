@@ -1,6 +1,14 @@
 import Corporate from '../assets/Corporate.jpg';
 
-export const services = [
+export interface ServiceItem{
+    image: string;
+    title: string;
+    description: string;
+    placeholder?: string;
+    buttonText: string;
+    label?: string;
+}
+export const services: ServiceItem[] = [
         {
             image: Corporate,
             title: "Track Ticket",

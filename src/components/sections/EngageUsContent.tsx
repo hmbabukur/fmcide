@@ -3,7 +3,10 @@ import { FaChevronLeft, FaInfoCircle } from 'react-icons/fa';
 import ListItem from '../userInterface/ListItem';
 import { engageUsForms } from '../../data/listItemsData';
 
-function EngageUsContent({ onGoBack }) {
+interface EngageUsContentProp{
+    onGoBack: () => void;
+}
+function EngageUsContent({ onGoBack }: EngageUsContentProp) {
     return (
         <div className="max-w-4xl mx-auto flex flex-col gap-6">
             <div className="bg-white rounded-xl border-2">

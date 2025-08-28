@@ -3,7 +3,10 @@ import Navbar from '../components/global/Navbar';
 import Footer from '../components/global/Footer';
 import EngageUsContent from '../components/sections/EngageUsContent';
 
-function EngageUsPage({ onGoBack }) {
+interface EngageUsPageProp{
+    onGoBack: () => void;
+}
+function EngageUsPage({ onGoBack }: EngageUsPageProp) {
     return (
         <>
             <Navbar />

@@ -4,7 +4,10 @@ import { services } from "../../data/servicesData";
 import Modal from "../userInterface/Modal";
 import ValidateDocumentForm from "../userInterface/ValidateDocumentForm";
 
-function ServiceGrid({ onEngageUsClick }) { 
+interface ServiceGridProp{
+    onClick: () => void;
+}
+function ServiceGrid({ onClick }: ServiceGridProp) { 
     const [isModalOpen, setIsModalOpen] = useState(false);
     
     return (
@@ -17,9 +20,9 @@ function ServiceGrid({ onEngageUsClick }) {
                     if (service.title === "Validate E-Signed Document") {
                         return () => setIsModalOpen(true);
                     } else if (service.title === "Engage Us") {
-                        return onEngageUsClick;
+                        return onClick;
                     } else {
-                        return null;
+                        return undefined; 
                     }
                 };
 
